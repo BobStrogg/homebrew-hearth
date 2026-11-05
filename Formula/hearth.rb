@@ -1,8 +1,8 @@
 class Hearth < Formula
   desc "Web UI for ACP coding agents"
   homepage "https://github.com/BobStrogg/hearth"
-  url "https://registry.npmjs.org/hearth-acp/-/hearth-acp-0.8.0.tgz"
-  sha256 "37a3dba75631539f2db5e8f32a175eb2c713c6d2b0668013327deea4c3e7ab18"
+  url "https://registry.npmjs.org/hearth-acp/-/hearth-acp-0.8.1.tgz"
+  sha256 "83429002247a0deb8b505ca7c8eff1b7981dd44c05109a7106864d6b9ddd69c7"
   license "MIT"
   depends_on "node"
   def install
